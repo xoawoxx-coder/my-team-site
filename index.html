@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แนะนำทีมงานของเรา</title>
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif; /* ใช้ฟอนต์ไทยยอดนิยม */
+            background-color: #f8fafc;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .team-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .member-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+            padding-bottom: 20px;
+        }
+        .member-card:hover {
+            transform: translateY(-10px);
+        }
+        .avatar {
+            width: 100%;
+            height: 250px;
+            background-color: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            color: #94a3b8;
+            object-fit: cover;
+        }
+        .info {
+            padding: 15px;
+        }
+        .name {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #1e293b;
+            margin: 10px 0 5px 0;
+        }
+        .role {
+            color: #2563eb;
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            display: block;
+        }
+        .description {
+            color: #64748b;
+            font-size: 0.9rem;
+            padding: 0 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>รู้จักกับทีมงานของเรา</h1>
+    <p>กลุ่มคนที่ร่วมกันสร้างสรรค์ผลงานที่ยอดเยี่ยม</p>
+</div>
+
+<div class="team-container">
+    <div class="member-card">
+        <div class="avatar">👤</div> <div class="info">
+            <span class="name">สมชาย ใจดี</span>
+            <span class="role">CEO & Founder</span>
+            <p class="description">ผู้นำที่มีวิสัยทัศน์กว้างไกลและรักการเขียนโค้ดเป็นชีวิตจิตใจ</p>
+        </div>
+    </div>
+
+    <div class="member-card">
+        <div class="avatar">👤</div>
+        <div class="info">
+            <span class="name">สมหญิง รักงาน</span>
+            <span class="role">Lead Designer</span>
+            <p class="description">ผู้เชี่ยวชาญด้านการออกแบบ UI/UX ที่ทำให้ทุกอย่างดูสวยงาม</p>
+        </div>
+    </div>
+
+    <div class="member-card">
+        <div class="avatar">👤</div>
+        <div class="info">
+            <span class="name">กิตติพงษ์ เรียนรู้</span>
+            <span class="role">Full Stack Developer</span>
+            <p class="description">เนรมิตไอเดียจากหน้ากระดาษให้กลายเป็นระบบที่ใช้งานได้จริง</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
